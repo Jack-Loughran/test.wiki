@@ -1,3 +1,3 @@
-home
-about
-content
+* home
+* about
+* content
